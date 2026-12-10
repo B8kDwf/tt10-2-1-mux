@@ -13,8 +13,13 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Remove flaky Microsoft apt repo
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+
       - name: Build GDS
         uses: TinyTapeout/tt-gds-action@tt10
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           flow: openlane2
 
@@ -34,8 +39,13 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Remove flaky Microsoft apt repo
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+
       - name: GL test
         uses: TinyTapeout/tt-gds-action/gl_test@tt10
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   viewer:
     needs: gds
