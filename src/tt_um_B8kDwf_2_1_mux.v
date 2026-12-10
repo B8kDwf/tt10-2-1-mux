@@ -12,12 +12,11 @@ input  wire [7:0] uio_in,
 output wire [7:0] uio_out,  // IOs: Output path
 output wire [7:0] uio_oe,   // IOs: Enable path (active high: 
 0=input, 1=output) 
-input  wire       ena,      // always 1 when the design is 
-powered, so you can ignore it 
+input  wire       ena,      // always 1 when the design is powered, so you can ignore it 
 input  wire       clk,      // clock 
 input  wire       rst_n     // reset_n - low to reset 
 ); 
-    wire A = ui_in[0]; 
+wire A = ui_in[0]; 
 wire B = ui_in[1]; 
 wire S = ui_in[2]; 
 wire O; 
