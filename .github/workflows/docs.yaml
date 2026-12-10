@@ -13,5 +13,8 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Remove flaky Microsoft apt repo
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+
       - name: Build docs
         uses: TinyTapeout/tt-gds-action/docs@tt10
