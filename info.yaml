@@ -1,7 +1,7 @@
 # Tiny Tapeout project information 
 project: 
 title:        "2-1 Multiplexer"      # Project title 
-author:       "ihfaz islam"      # Your name 
+author:       "B8kDwf"      # Your name 
 discord:      ""      # Your discord username, for 
 communication and automatically assigning you a Tapeout role 
 (optional) 
@@ -18,13 +18,13 @@ tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2,
 6x2 or 8x2 
 # Your top module name must start with "tt_um_". Make it unique 
 by including your github username: 
-top_module:  "tt_um_islam_ihfaz_2_1_mux" 
+top_module:  "tt_um_B8kDwf_2_1_mux" 
 # List your project's source files here. 
 # Source files must be in ./src and you must list each source 
 file separately, one per line.
 # Don't forget to also update `PROJECT_SOURCES` in 
 test/Makefile. 
-source_files: - "tt_um_islam_ihfaz_2_1_mux.v" 
+source_files: - "tt_um_B8kDwf_2_1_mux.v" 
 # The pinout of your project. Leave unused pins blank. DO NOT 
 delete or add any pins. 
 # This section is for the datasheet/website. Use descriptive 
